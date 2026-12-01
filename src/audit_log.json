@@ -8259,5 +8259,32 @@
     "category": "Filmes",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-01T01:18:48.462Z",
+    "headline": "Zagueiro do Santos rompe o ligamento do joelho esquerdo",
+    "source_url": "https://www.terra.com.br/esportes/santos/zagueiro-do-santos-rompe-o-ligamento-do-joelho-esquerdo,ddefea26cee4fe5dc0b5acec6da70e04sopv1rqg.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-01T01:18:48.669Z",
+    "headline": "Após polêmicas no Flamengo, Gabigol pode rebaixar Tite com o Botafogo",
+    "source_url": "https://www.terra.com.br/esportes/santos/apos-polemicas-no-flamengo-gabigol-pode-rebaixar-tite-com-o-botafogo,4f8ea9d7bd96dbd05de9e6bbc55be54c4r1ghvdj.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-01T01:19:08.165Z",
+    "headline": "Após 98 dias afastado da televisão, Alex Escobar retorna à Globo e relembra o período que considera o maior desafio de sua vida",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/series/apos-98-dias-afastado-da-televisao-alex-escobar-retorna-a-globo-e-relembra-o-periodo-que-considera-o-maior-desafio-de-sua-vida,92a8f6c9746b42eea4f8b8fcbf9f14a418sinw0u.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Séries",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }
 ]

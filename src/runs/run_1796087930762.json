@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-01T01:18:31.582Z",
+  "status": "COMPLETED",
+  "postsPlanned": 1,
+  "candidatesFound": 10,
+  "successfulPosts": [],
+  "failedPosts": [
+    {
+      "category": "Santos",
+      "title": "Zagueiro do Santos rompe o ligamento do joelho esquerdo",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Após polêmicas no Flamengo, Gabigol pode rebaixar Tite com o Botafogo",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    }
+  ]
+}

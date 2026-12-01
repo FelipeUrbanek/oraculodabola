@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-26T21:02:17.867Z",
+  "timestamp": "2026-12-01T01:18:51.778Z",
   "status": "COMPLETED_WITHOUT_POSTS",
   "postsPlanned": 1,
-  "candidatesFound": 3,
+  "candidatesFound": 11,
   "successfulPosts": [],
   "failedPosts": [
     {
-      "title": "Gérard Depardieu será julgado por estupro após pedido de apelação ser negado",
+      "title": "Após 98 dias afastado da televisão, Alex Escobar retorna à Globo e relembra o período que considera o maior desafio de sua vida",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
