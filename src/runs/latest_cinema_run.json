@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-01T01:18:51.778Z",
+  "timestamp": "2026-12-08T01:28:38.783Z",
   "status": "COMPLETED_WITHOUT_POSTS",
   "postsPlanned": 1,
-  "candidatesFound": 11,
+  "candidatesFound": 3,
   "successfulPosts": [],
   "failedPosts": [
     {
-      "title": "Após 98 dias afastado da televisão, Alex Escobar retorna à Globo e relembra o período que considera o maior desafio de sua vida",
+      "title": "O que significa Raul? Gíria ligada ao crime e nome de série da Netflix",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
