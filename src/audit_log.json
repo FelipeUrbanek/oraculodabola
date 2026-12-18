@@ -8340,5 +8340,59 @@
     "category": "Séries",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-18T00:16:21.385Z",
+    "headline": "CBF altera regulamento do Brasileirão e Santos pode ser beneficiado",
+    "source_url": "https://www.terra.com.br/esportes/santos/cbf-altera-regulamento-do-brasileirao-e-santos-pode-ser-beneficiado,3c12714aecb111e2b985c603e21817f18n4h6lm4.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-18T00:16:21.549Z",
+    "headline": "Conmebol proíbe duelos entre times do mesmo grupo nas oitavas em 2027",
+    "source_url": "https://www.terra.com.br/esportes/futebol/internacional/conmebol-proibe-duelos-entre-times-do-mesmo-grupo-nas-oitavas-em-2027,f05f9fb0d81331a8935abbc2ba8b3380asv4ioaq.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-18T00:16:21.727Z",
+    "headline": "Santos toma medida para pagar salários atrasados, apura jornalista",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-toma-medida-para-pagar-salarios-atrasados-apura-jornalista,c45424c20b45242797276f46eb81be18fmutr3z5.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-18T00:16:21.896Z",
+    "headline": "Santos busca recursos para quitar dívidas com os jogadores",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-busca-recursos-para-quitar-dividas-com-os-jogadores,30074263103fb6b80591b4b0ee7ad609cs90np81.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-18T00:16:22.074Z",
+    "headline": "Santos encara Everton na segunda fase preliminar da Libertadores 2027",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-encara-everton-na-segunda-fase-preliminar-da-libertadores-2027,c5d68572aa074d5526b438980ee940849l4uumap.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-18T00:17:18.847Z",
+    "headline": "Um filme de Natal da Netflix faz sucesso há semanas: quase 90% das críticas o recomendam",
+    "source_url": "https://www.terra.com.br/vida-e-estilo/natal/um-filme-de-natal-da-netflix-faz-sucesso-ha-semanas-quase-90-das-criticas-o-recomendam,7800229e8856fcd2844546fa27e95e35mb67jqh9.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }
 ]

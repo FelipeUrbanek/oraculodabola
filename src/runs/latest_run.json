@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T01:28:13.437Z",
+  "timestamp": "2026-12-18T00:16:03.687Z",
   "status": "COMPLETED",
   "postsPlanned": 1,
   "candidatesFound": 12,
@@ -7,27 +7,27 @@
   "failedPosts": [
     {
       "category": "Santos",
-      "title": "Ex-promessa do Santos pode retornar ao futebol brasileiro",
+      "title": "CBF altera regulamento do Brasileirão e Santos pode ser beneficiado",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Santos quer destaque do Botafogo, mas rival dificulta a negociação",
+      "title": "Conmebol proíbe duelos entre times do mesmo grupo nas oitavas em 2027",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Lateral que atua na Europa quer jogar no Santos em 2027; veja quem",
+      "title": "Santos toma medida para pagar salários atrasados, apura jornalista",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Fifa terá que pagar cerca de R$ 1,2 milhão ao Santos por intervenções",
+      "title": "Santos busca recursos para quitar dívidas com os jogadores",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Jacy, do Coritiba, entra na mira de clubes da Série A",
+      "title": "Santos encara Everton na segunda fase preliminar da Libertadores 2027",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
