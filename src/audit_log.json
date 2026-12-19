@@ -8394,5 +8394,95 @@
     "category": "Filmes",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.088Z",
+    "headline": "Santos pode receber bolada milionária graças ao Palmeiras",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-pode-receber-bolada-milionaria-gracas-ao-palmeiras,c66506ea925a446ac235a6922cd8ef7ck0gso0oy.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.139Z",
+    "headline": "Santos terá representante na Seleção Brasileira em 2027",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-tera-representante-na-selecao-brasileira-em-2027,583404db0eb9db11dba7baf1a4e44eb449ohae37.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.186Z",
+    "headline": "Thiago Maia inicia conversas para retornar ao Santos",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/thiago-maia-inicia-conversas-para-retornar-ao-santos,2c4e4c800770f65c090757493eb0bab9ztwk9rh4.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.238Z",
+    "headline": "Federação Paulista impõe restrição ao Santos",
+    "source_url": "https://www.terra.com.br/esportes/santos/federacao-paulista-impoe-restricao-ao-santos,2136f814882013bc93a00fd08fc49c34xjflt4gr.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.289Z",
+    "headline": "Diretoria do Santos faz promessa ao elenco nos bastidores",
+    "source_url": "https://www.terra.com.br/esportes/santos/diretoria-do-santos-faz-promessa-ao-elenco-nos-bastidores,be5430b731d990e171437ad540d32828i96uvztk.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.335Z",
+    "headline": "Conmebol divulga datas e horários da fase preliminar da Libertadores",
+    "source_url": "https://www.terra.com.br/esportes/futebol/libertadores/conmebol-divulga-datas-e-horarios-da-fase-preliminar-da-libertadores,fff2fc7a4e1c48ec6a3c56feb5a84312dxqix11b.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.382Z",
+    "headline": "Santos e Athletico têm datas e horários de jogos da Pré-Libertadores definidos; confira",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-e-athletico-tem-datas-e-horarios-de-jogos-da-pre-libertadores-definidos-confira,2895477b5b10c157469d9f5703f9b7b7uwap2c4b.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.429Z",
+    "headline": "Santos tem salários e 13° atrasados enquanto negocia permanência de estrelas",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-tem-salarios-e-13-atrasados-enquanto-negocia-permanencia-de-estrelas,469cecb9fe237ef0a5cdbb4f33fa2913ctruhoja.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:08:43.474Z",
+    "headline": "Prefeitura suspende obra da Vila Belmiro e exige regularização do Santos",
+    "source_url": "https://www.terra.com.br/esportes/santos/prefeitura-suspende-obra-da-vila-belmiro-e-exige-regularizacao-do-santos,4c3f7804fcebb414b8e9ad3617de78715axwvpcq.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-19T00:09:55.017Z",
+    "headline": "Ganhou 4 estatuetas do Oscar e nos presenteou com uma das melhores interpretações de Colin Firth: Esse filme é uma joia do cinema britânico e est...",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/ganhou-4-estatuetas-do-oscar-e-nos-presenteou-com-uma-das-melhores-interpretacoes-de-colin-firth-esse-filme-e-uma-joia-do-cinema-britanico-e-esta-no-streaming,46baac9a3cbe7e15d27e7988c6ef5118h0hudmxr.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }
 ]
