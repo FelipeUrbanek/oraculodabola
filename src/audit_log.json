@@ -8484,5 +8484,23 @@
     "category": "Filmes",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-21T00:15:13.992Z",
+    "headline": "Santos oficializa 10 renovações e anuncia três novos nomes",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-oficializa-10-renovacoes-e-anuncia-tres-novos-nomes,f5af28779cbff8cdbfb3e33a1bb8d488ii4siaii.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-21T00:16:12.169Z",
+    "headline": "House of the Dragon: Terceira temporada inicia gravações no Reino Unido",
+    "source_url": "backup_cinema_1797812171973",
+    "source_domain": "backup_news",
+    "category": "Séries",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }
 ]
