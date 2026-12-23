@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-12-23T01:06:06.933Z",
+  "status": "COMPLETED",
+  "postsPlanned": 1,
+  "candidatesFound": 12,
+  "successfulPosts": [],
+  "failedPosts": [
+    {
+      "category": "Santos",
+      "title": "Gabigol fica no Santos? Negociação com o Cruzeiro segue em andamento",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Santos define local da pré-temporada e estreará no Estadual no interior",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Santos empossa Marcelo Teixeira e define comando do Conselho Deliberativo",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Santos tem retorno antecipado de jogador importante aos treinos",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Cuca vê espaço para troca e cita trio do Santos em negociação por Jacy",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    }
+  ]
+}

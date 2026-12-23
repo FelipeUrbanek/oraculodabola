@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-21T00:15:18.208Z",
+  "timestamp": "2026-12-23T01:06:28.493Z",
   "status": "COMPLETED_WITHOUT_POSTS",
   "postsPlanned": 1,
-  "candidatesFound": 0,
+  "candidatesFound": 3,
   "successfulPosts": [],
   "failedPosts": [
     {
-      "title": "House of the Dragon: Terceira temporada inicia gravações no Reino Unido",
+      "title": "Steven Spielberg, de 80 anos, sobre sua dieta: 'Nunca na minha vida tomei uma xícara de café. Tenho cafeína naturalmente'",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]

@@ -8502,5 +8502,59 @@
     "category": "Séries",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-23T01:06:24.162Z",
+    "headline": "Gabigol fica no Santos? Negociação com o Cruzeiro segue em andamento",
+    "source_url": "https://www.terra.com.br/esportes/cruzeiro/gabigol-fica-no-santos-negociacao-com-o-cruzeiro-segue-em-andamento,43a443385c01807182e0dbd16cbcea9f4n76zpzh.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-23T01:06:24.264Z",
+    "headline": "Santos define local da pré-temporada e estreará no Estadual no interior",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-define-local-da-pre-temporada-e-estreara-no-estadual-no-interior,a7c1fabf8b68f0cfbb7fc43ef1de28fbqzpqxsfd.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-23T01:06:24.357Z",
+    "headline": "Santos empossa Marcelo Teixeira e define comando do Conselho Deliberativo",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-empossa-marcelo-teixeira-e-define-comando-do-conselho-deliberativo,2e6a7d5025fd5491a67bbae219952e29zravswvk.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-23T01:06:24.455Z",
+    "headline": "Santos tem retorno antecipado de jogador importante aos treinos",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-tem-retorno-antecipado-de-jogador-importante-aos-treinos,aa8ad3a05ad30cccd0ca269b6319d39dv7t7bge2.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-23T01:06:24.547Z",
+    "headline": "Cuca vê espaço para troca e cita trio do Santos em negociação por Jacy",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/cuca-ve-espaco-para-troca-e-cita-trio-do-santos-em-negociacao-por-jacy,61235a2ac5a51c8b3a22bff63debc1359rh3vaw6.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-23T01:06:46.024Z",
+    "headline": "Steven Spielberg, de 80 anos, sobre sua dieta: 'Nunca na minha vida tomei uma xícara de café. Tenho cafeína naturalmente'",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/steven-spielberg-de-80-anos-sobre-sua-dieta-nunca-na-minha-vida-tomei-uma-xicara-de-cafe-tenho-cafeina-naturalmente,b0742ac6e1c1817bf8e24b0c9b4e8c1c6flybiok.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }
 ]
