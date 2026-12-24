@@ -1,33 +1,43 @@
 {
-  "timestamp": "2026-12-23T01:06:06.933Z",
+  "timestamp": "2026-12-24T01:12:24.547Z",
   "status": "COMPLETED",
   "postsPlanned": 1,
-  "candidatesFound": 12,
+  "candidatesFound": 11,
   "successfulPosts": [],
   "failedPosts": [
     {
       "category": "Santos",
-      "title": "Gabigol fica no Santos? Negociação com o Cruzeiro segue em andamento",
+      "title": "Santos tem dez dias para pagar Cuiabá e Coritiba e evitar transfer bans",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Santos define local da pré-temporada e estreará no Estadual no interior",
+      "title": "Santos apresenta proposta oficial pelo zagueiro Jacy, do Coritiba",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Santos empossa Marcelo Teixeira e define comando do Conselho Deliberativo",
+      "title": "De Fla a Cruzeiro e Santos, Gabigol coleciona mansões de até R$ 25 milhões",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Santos tem retorno antecipado de jogador importante aos treinos",
+      "title": "Santos pode faturar milhões com primeiro reforço do Palmeiras para 2027",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Cuca vê espaço para troca e cita trio do Santos em negociação por Jacy",
+      "title": "Santos prioriza renovações e tenta resolver pendências até o fim do ano",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Férias dos jogadores têm Disney, reencontro na NBA e F1 em Abu Dhabi",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Volante do Santos entra na mira de clube da Série B",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]

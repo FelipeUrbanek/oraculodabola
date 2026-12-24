@@ -8556,5 +8556,77 @@
     "category": "Filmes",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:39.338Z",
+    "headline": "Santos tem dez dias para pagar Cuiabá e Coritiba e evitar transfer bans",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/santos-tem-dez-dias-para-pagar-cuiaba-e-coritiba-e-evitar-transfer-bans,10059273500a6d0ccbcb16052fe11dbcuwwia4z1.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:39.510Z",
+    "headline": "Santos apresenta proposta oficial pelo zagueiro Jacy, do Coritiba",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/santos-apresenta-proposta-oficial-pelo-zagueiro-jacy-do-coritiba,3834721c627e199088e671ca68e24d2aaoscbnji.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:39.649Z",
+    "headline": "De Fla a Cruzeiro e Santos, Gabigol coleciona mansões de até R$ 25 milhões",
+    "source_url": "https://www.terra.com.br/esportes/cruzeiro/de-fla-a-cruzeiro-e-santos-gabigol-coleciona-mansoes-de-ate-r-25-milhoes,8d3ba4e0dfebeebd93aad8e8f6803261py31uaoz.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:39.831Z",
+    "headline": "Santos pode faturar milhões com primeiro reforço do Palmeiras para 2027",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-pode-faturar-milhoes-com-primeiro-reforco-do-palmeiras-para-2027,e8b4bb2db196e20e75b2207d26fc9660n29e8xis.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:40.289Z",
+    "headline": "Santos prioriza renovações e tenta resolver pendências até o fim do ano",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-prioriza-renovacoes-e-tenta-resolver-pendencias-ate-o-fim-do-ano,addbdcded6d71ed27bda3726e413acf11l5rflby.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:40.550Z",
+    "headline": "Férias dos jogadores têm Disney, reencontro na NBA e F1 em Abu Dhabi",
+    "source_url": "https://www.terra.com.br/esportes/basquete/nba/ferias-dos-jogadores-tem-disney-reencontro-na-nba-e-f1-em-abu-dhabi,2e82bb0660ae1cd9e2b221a7cc35aceenkxgib5j.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:12:40.997Z",
+    "headline": "Volante do Santos entra na mira de clube da Série B",
+    "source_url": "https://www.terra.com.br/esportes/santos/volante-do-santos-entra-na-mira-de-clube-da-serie-b,b1bc6ec1b3f24c8dfe2f3113fb14bda9sfpkhsbb.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-24T01:13:25.095Z",
+    "headline": "Morre Clint Eastwood, diretor vencedor do Oscar e astro de 'Dirty Harry'",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/morre-clint-eastwood-diretor-vencedor-do-oscar-e-astro-de-dirty-harry,bcbee377a6492b6815d6c4c771b94193e57rzo18.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }
 ]

@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-23T01:06:28.493Z",
+  "timestamp": "2026-12-24T01:12:44.479Z",
   "status": "COMPLETED_WITHOUT_POSTS",
   "postsPlanned": 1,
-  "candidatesFound": 3,
+  "candidatesFound": 4,
   "successfulPosts": [],
   "failedPosts": [
     {
-      "title": "Steven Spielberg, de 80 anos, sobre sua dieta: 'Nunca na minha vida tomei uma xícara de café. Tenho cafeína naturalmente'",
+      "title": "Morre Clint Eastwood, diretor vencedor do Oscar e astro de 'Dirty Harry'",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
