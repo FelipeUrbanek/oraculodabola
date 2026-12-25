@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-24T01:12:44.479Z",
+  "timestamp": "2026-12-25T01:07:14.547Z",
   "status": "COMPLETED_WITHOUT_POSTS",
   "postsPlanned": 1,
-  "candidatesFound": 4,
+  "candidatesFound": 5,
   "successfulPosts": [],
   "failedPosts": [
     {
-      "title": "Morre Clint Eastwood, diretor vencedor do Oscar e astro de 'Dirty Harry'",
+      "title": "Com toda a tristeza em nossos corações: te contamos tudo o que há de errado em 'Simplesmente Amor', um clássico filme de Natal por excelência",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]

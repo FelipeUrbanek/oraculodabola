@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-05-16T02:14:24.633Z",
-    "headline": "ANCELOTTI OBSERVA PAQUETÁ NA ARENA",
-    "source_url": "https://www.instagram.com/p/DYX3GVQHywB/",
-    "source_domain": "www.instagram.com",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T02:22:26.233Z",
-    "headline": "DÍVIDA DE AREZO LEVA GRÊMIO À FIFA",
-    "source_url": "https://www.terra.com.br/esportes/gremio/gremio-sofre-cobranca-de-clube-uruguaio-por-divida-e-caso-pode-parar-na-fifa,ddbe03d6f8e886a910fc08a5fd82e141lqrmd5wm.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Grêmio",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T02:28:04.365Z",
-    "headline": "RAIO-X 2025: RECEITA X DESEMPENHO",
-    "source_url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/raio-x-veja-comparativo-entre-receitas-e-posicoes-no-brasileirao-2025/",
-    "source_domain": "www.itatiaia.com.br",
-    "category": "Bragantino",
-    "status": "SUCCESS"
-  },
-  {
     "timestamp": "2026-05-16T10:51:48.609Z",
     "headline": "SÉRIE D: CHOQUE MINEIRO NA 7ª RODADA!",
     "source_url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-d/rodada-da-serie-d-do-brasileirao-tera-duelos-entre-clubes-mineiros-veja/",
@@ -8624,6 +8600,42 @@
     "timestamp": "2026-12-24T01:13:25.095Z",
     "headline": "Morre Clint Eastwood, diretor vencedor do Oscar e astro de 'Dirty Harry'",
     "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/morre-clint-eastwood-diretor-vencedor-do-oscar-e-astro-de-dirty-harry,bcbee377a6492b6815d6c4c771b94193e57rzo18.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-25T01:07:11.012Z",
+    "headline": "Santos segue em negociações com destaques do elenco, apesar de transfer ban",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-segue-em-negociacoes-com-destaques-do-elenco-apesar-de-transfer-ban,fe692d59fb2af8fc9085ab177e9c1cd3lj8vlyvh.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-25T01:07:11.069Z",
+    "headline": "Agenda de janeiro tem cinco clássicos paulistas; veja datas e horários",
+    "source_url": "https://www.terra.com.br/esportes/corinthians/agenda-de-janeiro-tem-cinco-classicos-paulistas-veja-datas-e-horarios,6c5fe4f9a8602a64696a8bc0ffbd76cdos9maxya.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-25T01:07:11.130Z",
+    "headline": "Santos abre portas para troca de jogadores com o Internacional",
+    "source_url": "https://www.terra.com.br/esportes/santos/santos-abre-portas-para-troca-de-jogadores-com-o-internacional,32a9a095e100522ba6dcca8674b82ee1omz3hgw9.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-25T01:07:31.870Z",
+    "headline": "Com toda a tristeza em nossos corações: te contamos tudo o que há de errado em 'Simplesmente Amor', um clássico filme de Natal por excelência",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/com-toda-a-tristeza-em-nossos-coracoes-te-contamos-tudo-o-que-ha-de-errado-em-simplesmente-amor-um-classico-filme-de-natal-por-excelencia,bf8aeb9275beb3ee634151153b795fef6of3u1rc.html",
     "source_domain": "www.terra.com.br",
     "category": "Filmes",
     "status": "FAILED",

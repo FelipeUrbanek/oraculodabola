@@ -1,43 +1,23 @@
 {
-  "timestamp": "2026-12-24T01:12:24.547Z",
+  "timestamp": "2026-12-25T01:06:55.614Z",
   "status": "COMPLETED",
   "postsPlanned": 1,
-  "candidatesFound": 11,
+  "candidatesFound": 12,
   "successfulPosts": [],
   "failedPosts": [
     {
       "category": "Santos",
-      "title": "Santos tem dez dias para pagar Cuiabá e Coritiba e evitar transfer bans",
+      "title": "Santos segue em negociações com destaques do elenco, apesar de transfer ban",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Santos apresenta proposta oficial pelo zagueiro Jacy, do Coritiba",
+      "title": "Agenda de janeiro tem cinco clássicos paulistas; veja datas e horários",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "De Fla a Cruzeiro e Santos, Gabigol coleciona mansões de até R$ 25 milhões",
-      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
-    },
-    {
-      "category": "Santos",
-      "title": "Santos pode faturar milhões com primeiro reforço do Palmeiras para 2027",
-      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
-    },
-    {
-      "category": "Santos",
-      "title": "Santos prioriza renovações e tenta resolver pendências até o fim do ano",
-      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
-    },
-    {
-      "category": "Santos",
-      "title": "Férias dos jogadores têm Disney, reencontro na NBA e F1 em Abu Dhabi",
-      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
-    },
-    {
-      "category": "Santos",
-      "title": "Volante do Santos entra na mira de clube da Série B",
+      "title": "Santos abre portas para troca de jogadores com o Internacional",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
