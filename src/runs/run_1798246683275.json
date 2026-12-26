@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-26T00:57:45.776Z",
+  "status": "COMPLETED",
+  "postsPlanned": 1,
+  "candidatesFound": 6,
+  "successfulPosts": [],
+  "failedPosts": [
+    {
+      "category": "Santos",
+      "title": "Fora dos planos do Santos, Moisés entra na mira de cinco clubes",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Sem Vila Belmiro, Santos irá desafiar duplo jejum no início de 2027",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Quando começa o Paulistão? Veja o regulamento",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    }
+  ]
+}

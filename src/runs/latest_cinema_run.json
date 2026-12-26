@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-25T01:07:14.547Z",
+  "timestamp": "2026-12-26T00:58:04.305Z",
   "status": "COMPLETED_WITHOUT_POSTS",
   "postsPlanned": 1,
-  "candidatesFound": 5,
+  "candidatesFound": 4,
   "successfulPosts": [],
   "failedPosts": [
     {
-      "title": "Com toda a tristeza em nossos corações: te contamos tudo o que há de errado em 'Simplesmente Amor', um clássico filme de Natal por excelência",
+      "title": "Quase 15 milhões de visualizações na Netflix: o filme de 1 hora e 40 minutos perfeito para o Natal e uma tarde no sofá com pipoca",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]

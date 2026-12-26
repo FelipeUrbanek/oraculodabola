@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-05-16T10:51:48.609Z",
-    "headline": "SÉRIE D: CHOQUE MINEIRO NA 7ª RODADA!",
-    "source_url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/brasileirao-serie-d/rodada-da-serie-d-do-brasileirao-tera-duelos-entre-clubes-mineiros-veja/",
-    "source_domain": "www.itatiaia.com.br",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T12:47:21.947Z",
-    "headline": "CRISE E RENOVAÇÃO: JÚLIO OLIVEIRA NA PONTE",
-    "source_url": "https://www.futebolinterior.com.br/ponte-preta-renova-contrato-de-promessa-da-base-ate-2029/",
-    "source_domain": "www.futebolinterior.com.br",
-    "category": "Bragantino",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T14:23:21.216Z",
-    "headline": "FIM DE CICLO: LEWANDOWSKI SAI DO BARÇA",
-    "source_url": "https://www.gazetaesportiva.com/times/barcelona/robert-lewandowski-saida-barcelona/",
-    "source_domain": "www.gazetaesportiva.com",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T14:45:39.499Z",
-    "headline": "LUTO NO PIAUÍ: MORRE ABNOAN ARCANJO",
-    "source_url": "https://g1.globo.com/pi/piaui/noticia/2026/05/16/jogador-de-futebol-morre-acidente-piaui.ghtml",
-    "source_domain": "g1.globo.com",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
     "timestamp": "2026-05-16T15:10:17.511Z",
     "headline": "PARANÁ ATROPELA E FOCA NO ACESSO",
     "source_url": "https://www.bandab.com.br/esporte/times/parana-clube/tcheco-abre-jogo-mudancas-parana-clube-segundona/",
@@ -8636,6 +8604,42 @@
     "timestamp": "2026-12-25T01:07:31.870Z",
     "headline": "Com toda a tristeza em nossos corações: te contamos tudo o que há de errado em 'Simplesmente Amor', um clássico filme de Natal por excelência",
     "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/com-toda-a-tristeza-em-nossos-coracoes-te-contamos-tudo-o-que-ha-de-errado-em-simplesmente-amor-um-classico-filme-de-natal-por-excelencia,bf8aeb9275beb3ee634151153b795fef6of3u1rc.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-26T00:58:01.016Z",
+    "headline": "Fora dos planos do Santos, Moisés entra na mira de cinco clubes",
+    "source_url": "https://www.terra.com.br/esportes/santos/fora-dos-planos-do-santos-moises-entra-na-mira-de-cinco-clubes,d770e6b18da150c4ecc6b66cab7f3af58po2whpv.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-26T00:58:01.130Z",
+    "headline": "Sem Vila Belmiro, Santos irá desafiar duplo jejum no início de 2027",
+    "source_url": "https://www.terra.com.br/esportes/santos/sem-vila-belmiro-santos-ira-desafiar-duplo-jejum-no-inicio-de-2027,cd6c75119c40ee4b77b367de16b9f29dy4jdb8ee.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-26T00:58:01.245Z",
+    "headline": "Quando começa o Paulistão? Veja o regulamento",
+    "source_url": "https://www.terra.com.br/esportes/futebol/quando-comeca-o-paulistao-veja-o-regulamento,645cedabf3f5d1910cdabd091d8cb196ngqpnvm1.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-26T00:58:24.310Z",
+    "headline": "Quase 15 milhões de visualizações na Netflix: o filme de 1 hora e 40 minutos perfeito para o Natal e uma tarde no sofá com pipoca",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/quase-15-milhoes-de-visualizacoes-na-netflix-o-filme-de-1-hora-e-40-minutos-perfeito-para-o-natal-e-uma-tarde-no-sofa-com-pipoca,34b95924cfd9246d2971d04386012fecw4ibhwqm.html",
     "source_domain": "www.terra.com.br",
     "category": "Filmes",
     "status": "FAILED",

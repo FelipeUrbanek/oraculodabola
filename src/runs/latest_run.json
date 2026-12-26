@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-25T01:06:55.614Z",
+  "timestamp": "2026-12-26T00:57:45.776Z",
   "status": "COMPLETED",
   "postsPlanned": 1,
-  "candidatesFound": 12,
+  "candidatesFound": 6,
   "successfulPosts": [],
   "failedPosts": [
     {
       "category": "Santos",
-      "title": "Santos segue em negociações com destaques do elenco, apesar de transfer ban",
+      "title": "Fora dos planos do Santos, Moisés entra na mira de cinco clubes",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Agenda de janeiro tem cinco clássicos paulistas; veja datas e horários",
+      "title": "Sem Vila Belmiro, Santos irá desafiar duplo jejum no início de 2027",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Santos abre portas para troca de jogadores com o Internacional",
+      "title": "Quando começa o Paulistão? Veja o regulamento",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
