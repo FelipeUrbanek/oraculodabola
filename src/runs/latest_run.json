@@ -1,23 +1,18 @@
 {
-  "timestamp": "2026-12-26T00:57:45.776Z",
+  "timestamp": "2026-12-27T00:24:32.565Z",
   "status": "COMPLETED",
   "postsPlanned": 1,
-  "candidatesFound": 6,
+  "candidatesFound": 5,
   "successfulPosts": [],
   "failedPosts": [
     {
       "category": "Santos",
-      "title": "Fora dos planos do Santos, Moisés entra na mira de cinco clubes",
+      "title": "Santos tem interesse na contratação do zagueiro Arboleda, do São Paulo",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Sem Vila Belmiro, Santos irá desafiar duplo jejum no início de 2027",
-      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
-    },
-    {
-      "category": "Santos",
-      "title": "Quando começa o Paulistão? Veja o regulamento",
+      "title": "Vojvoda pode ajudar a tirar atacante do Santos",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]

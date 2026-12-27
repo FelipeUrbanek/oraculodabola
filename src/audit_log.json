@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-05-16T15:10:17.511Z",
-    "headline": "PARANÁ ATROPELA E FOCA NO ACESSO",
-    "source_url": "https://www.bandab.com.br/esporte/times/parana-clube/tcheco-abre-jogo-mudancas-parana-clube-segundona/",
-    "source_domain": "www.bandab.com.br",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T16:40:31.701Z",
-    "headline": "FORTUNA NA COPA DO BRASIL!",
-    "source_url": "https://www.tnh1.com.br/variedades/clubes-brasileiros-receberam-quase-r-90-milhoes-por-classificacao-na-copa-do-brasil/",
-    "source_domain": "www.tnh1.com.br",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T17:43:02.950Z",
-    "headline": "SON E KIM: COREIA PRONTA PARA A COPA",
-    "source_url": "https://www.gazetaesportiva.com/copa-do-mundo/convocados-coreia-do-sul-copa-2026/?amp",
-    "source_domain": "www.gazetaesportiva.com",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
     "timestamp": "2026-05-16T18:45:07.183Z",
     "headline": "ACORDO FECHADO: XABI NO CHELSEA",
     "source_url": "https://www.gazetaesportiva.com/times/chelsea/xabi-alonso-alinha-acordo-para-ser-o-novo-tecnico-do-chelsea/",
@@ -8638,6 +8614,33 @@
   },
   {
     "timestamp": "2026-12-26T00:58:24.310Z",
+    "headline": "Quase 15 milhões de visualizações na Netflix: o filme de 1 hora e 40 minutos perfeito para o Natal e uma tarde no sofá com pipoca",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/quase-15-milhoes-de-visualizacoes-na-netflix-o-filme-de-1-hora-e-40-minutos-perfeito-para-o-natal-e-uma-tarde-no-sofa-com-pipoca,34b95924cfd9246d2971d04386012fecw4ibhwqm.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-27T00:24:46.683Z",
+    "headline": "Santos tem interesse na contratação do zagueiro Arboleda, do São Paulo",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/santos-tem-interesse-na-contratacao-do-zagueiro-arboleda-do-sao-paulo,132295a3d3460a61eca1785a3950c32ai1mp7enl.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-27T00:24:46.771Z",
+    "headline": "Vojvoda pode ajudar a tirar atacante do Santos",
+    "source_url": "https://www.terra.com.br/esportes/santos/vojvoda-pode-ajudar-a-tirar-atacante-do-santos,285c942bebbe3d930afe83c9e5338cb44oyc6so8.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-27T00:25:40.112Z",
     "headline": "Quase 15 milhões de visualizações na Netflix: o filme de 1 hora e 40 minutos perfeito para o Natal e uma tarde no sofá com pipoca",
     "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/quase-15-milhoes-de-visualizacoes-na-netflix-o-filme-de-1-hora-e-40-minutos-perfeito-para-o-natal-e-uma-tarde-no-sofa-com-pipoca,34b95924cfd9246d2971d04386012fecw4ibhwqm.html",
     "source_domain": "www.terra.com.br",
