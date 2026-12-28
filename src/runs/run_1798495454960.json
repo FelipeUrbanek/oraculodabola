@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-28T22:03:59.143Z",
+  "status": "COMPLETED",
+  "postsPlanned": 1,
+  "candidatesFound": 5,
+  "successfulPosts": [],
+  "failedPosts": [
+    {
+      "category": "Santos",
+      "title": "Rodinei comete gafe nas redes e vira alvo de companheiro do Santos",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Cruzeiro muda postura, e Santos fica perto de manter Gabigol em 2027",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    }
+  ]
+}

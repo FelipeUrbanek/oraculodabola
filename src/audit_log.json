@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-05-16T21:59:28.489Z",
-    "headline": "REJEITADO",
-    "source_url": "https://www.terra.com.br/esportes/gremio/clube-frances-entra-na-disputa-por-joia-do-gremio-e-prepara-proposta-milionaria,aabc8a594e6abaa9fe189240ea3fb6c32hyqp736.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Grêmio",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T22:13:38.874Z",
-    "headline": "HULK É APRESENTADO NO FLUMINENSE",
-    "source_url": "https://www.terra.com.br/esportes/fluminense/hulk-diz-que-ja-se-sente-em-casa-no-fluminense-e-promete-vontade-e-determinacao,c9568288ac80b6c2ea3cb4c8286ebef57goaejbw.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Fluminense",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T22:28:13.702Z",
-    "headline": "GRÊMIO RESPALDA CASTRO E BUSCA MEIA",
-    "source_url": "https://www.terra.com.br/esportes/gremio/vice-presidente-do-gremio-expoe-carencias-banca-luis-castro-e-mira-reforcos,8bb99e844a1c2338de4ff2d534fabefauof5gg5g.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Grêmio",
-    "status": "SUCCESS"
-  },
-  {
     "timestamp": "2026-05-16T23:15:01.732Z",
     "headline": "VAZOU A NOVA CAMISA 3 DO FLAMENGO!",
     "source_url": "https://www.terra.com.br/esportes/flamengo/vaza-nova-camisa-do-flamengo,ac3c2e6f3268aaf1ec38386dc7779569c67htn49.html",
@@ -8645,6 +8621,33 @@
   },
   {
     "timestamp": "2026-12-28T00:42:19.199Z",
+    "headline": "Série de \"Harry Potter\": diretor entrega 3 easter eggs escondidos nos primeiros episódios",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/series/serie-de-harry-potter-diretor-entrega-3-easter-eggs-escondidos-nos-primeiros-episodios,434c3c21f89b368620be3210f907f5895r3ssg90.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Séries",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T22:04:12.012Z",
+    "headline": "Rodinei comete gafe nas redes e vira alvo de companheiro do Santos",
+    "source_url": "https://www.terra.com.br/esportes/santos/rodinei-comete-gafe-nas-redes-e-vira-alvo-de-companheiro-do-santos,ea3d16e857f951bd3b12b36e0750203agappdgxi.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T22:04:12.130Z",
+    "headline": "Cruzeiro muda postura, e Santos fica perto de manter Gabigol em 2027",
+    "source_url": "https://www.terra.com.br/esportes/cruzeiro/cruzeiro-muda-postura-e-santos-fica-perto-de-manter-gabigol-em-2027,29b96f8bdf3639dcccd1de18c0f295bedc2acolv.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T22:05:12.248Z",
     "headline": "Série de \"Harry Potter\": diretor entrega 3 easter eggs escondidos nos primeiros episódios",
     "source_url": "https://www.terra.com.br/diversao/entre-telas/series/serie-de-harry-potter-diretor-entrega-3-easter-eggs-escondidos-nos-primeiros-episodios,434c3c21f89b368620be3210f907f5895r3ssg90.html",
     "source_domain": "www.terra.com.br",
