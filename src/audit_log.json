@@ -1,46 +1,5 @@
 [
   {
-    "timestamp": "2026-05-16T18:45:07.183Z",
-    "headline": "ACORDO FECHADO: XABI NO CHELSEA",
-    "source_url": "https://www.gazetaesportiva.com/times/chelsea/xabi-alonso-alinha-acordo-para-ser-o-novo-tecnico-do-chelsea/",
-    "source_domain": "www.gazetaesportiva.com",
-    "category": "Athletico-PR",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T21:31:18.130Z",
-    "headline": "BAHIA VENCE E INVADE O G4",
-    "source_url": "https://www.terra.com.br/esportes/bahia/em-casa-bahia-vence-o-red-bull-bragantino-e-entra-no-g4-do-brasileirao,cf8b0566fe00bf25366ebfab5c1dd1578tei6xxr.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Bahia",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T21:44:26.754Z",
-    "headline": "EVERSON BRILHA E GALO AVANÇA",
-    "source_url": "https://www.terra.com.br/esportes/atletico-mg/nos-penaltis-everson-brilha-e-garante-classificacao-do-atletico-na-copa-do-brasil,a8e3c1c834b0a9633ce3d977feff2ceav4ai66q1.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Ceará",
-    "status": "SUCCESS"
-  },
-  {
-    "timestamp": "2026-05-16T21:53:51.972Z",
-    "headline": "Clube francês entra na disputa por joia do Grêmio e prepara proposta milionária",
-    "source_url": "https://www.terra.com.br/esportes/gremio/clube-frances-entra-na-disputa-por-joia-do-gremio-e-prepara-proposta-milionaria,aabc8a594e6abaa9fe189240ea3fb6c32hyqp736.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Grêmio",
-    "status": "REJECTED",
-    "reason": "❌ Notícia muito vaga: Sem nome de time ou de profissional no caption."
-  },
-  {
-    "timestamp": "2026-05-16T21:55:08.050Z",
-    "headline": "GUERRA DE GIGANTES: ATHLETICO X FLAMENGO",
-    "source_url": "https://www.terra.com.br/esportes/flamengo/athletico-x-flamengo-onde-assistir-escalacoes-e-arbitragem,a34a85cb6d6939247526a1cadbcdd054yv80ofaa.html",
-    "source_domain": "www.terra.com.br",
-    "category": "Flamengo",
-    "status": "SUCCESS"
-  },
-  {
     "timestamp": "2026-05-16T21:59:28.489Z",
     "headline": "REJEITADO",
     "source_url": "https://www.terra.com.br/esportes/gremio/clube-frances-entra-na-disputa-por-joia-do-gremio-e-prepara-proposta-milionaria,aabc8a594e6abaa9fe189240ea3fb6c32hyqp736.html",
@@ -8645,6 +8604,51 @@
     "source_url": "https://www.terra.com.br/diversao/entre-telas/filmes/quase-15-milhoes-de-visualizacoes-na-netflix-o-filme-de-1-hora-e-40-minutos-perfeito-para-o-natal-e-uma-tarde-no-sofa-com-pipoca,34b95924cfd9246d2971d04386012fecw4ibhwqm.html",
     "source_domain": "www.terra.com.br",
     "category": "Filmes",
+    "status": "FAILED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T00:41:17.978Z",
+    "headline": "Sem Gabigol, elenco do Cruzeiro faz bateria de exames",
+    "source_url": "https://www.terra.com.br/esportes/cruzeiro/sem-gabigol-elenco-do-cruzeiro-faz-bateria-de-exames,d220bacd2ec44b27f144f31ca8dbc027cei7avxk.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T00:41:18.109Z",
+    "headline": "Longe do Santos: Gabigol tem futuro definido pelo Cruzeiro",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/longe-do-santos-gabigol-tem-futuro-definido-pelo-cruzeiro,63f5ac88fdbf69ab3371b9b3a47d1ddb2zrhh1fd.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T00:41:18.203Z",
+    "headline": "Santos pode sofrer novo transfer ban por dívida com Coritiba",
+    "source_url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/santos-pode-sofrer-novo-transfer-ban-por-divida-com-coritiba,c1fda93f1cca444b646c0692be593ecbmtpjsgyp.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T00:41:18.310Z",
+    "headline": "Mirassol fica próximo de fechar com dois novos reforços",
+    "source_url": "https://www.terra.com.br/esportes/mirassol-fica-proximo-de-fechar-com-dois-novos-reforcos,1ef10463d9bcf59bad38e9568002a7e2zkqymdme.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Santos",
+    "status": "REJECTED",
+    "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+  },
+  {
+    "timestamp": "2026-12-28T00:42:19.199Z",
+    "headline": "Série de \"Harry Potter\": diretor entrega 3 easter eggs escondidos nos primeiros episódios",
+    "source_url": "https://www.terra.com.br/diversao/entre-telas/series/serie-de-harry-potter-diretor-entrega-3-easter-eggs-escondidos-nos-primeiros-episodios,434c3c21f89b368620be3210f907f5895r3ssg90.html",
+    "source_domain": "www.terra.com.br",
+    "category": "Séries",
     "status": "FAILED",
     "reason": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
   }

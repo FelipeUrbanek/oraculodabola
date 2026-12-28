@@ -1,18 +1,28 @@
 {
-  "timestamp": "2026-12-27T00:24:32.565Z",
+  "timestamp": "2026-12-28T00:41:02.150Z",
   "status": "COMPLETED",
   "postsPlanned": 1,
-  "candidatesFound": 5,
+  "candidatesFound": 7,
   "successfulPosts": [],
   "failedPosts": [
     {
       "category": "Santos",
-      "title": "Santos tem interesse na contratação do zagueiro Arboleda, do São Paulo",
+      "title": "Sem Gabigol, elenco do Cruzeiro faz bateria de exames",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     },
     {
       "category": "Santos",
-      "title": "Vojvoda pode ajudar a tirar atacante do Santos",
+      "title": "Longe do Santos: Gabigol tem futuro definido pelo Cruzeiro",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Santos pode sofrer novo transfer ban por dívida com Coritiba",
+      "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
+    },
+    {
+      "category": "Santos",
+      "title": "Mirassol fica próximo de fechar com dois novos reforços",
       "error": "❌ Falha crítica: Nenhum modelo (Gemini ou Groq) respondeu."
     }
   ]
